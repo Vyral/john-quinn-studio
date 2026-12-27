@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Do you want to sell your home without the hassle of listing it? Even with our
   market as incredibly busy as it is, our new program makes this possible.
+publish_as_a_podcast: true
+episode_description: >-
+  Do you want to sell your home without the hassle of listing it? Even with our
+  market as incredibly busy as it is, our new program makes this possible.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+Sell+Your+Home+Without+Listing+It+on+the+Market.mp4
 pullquote:

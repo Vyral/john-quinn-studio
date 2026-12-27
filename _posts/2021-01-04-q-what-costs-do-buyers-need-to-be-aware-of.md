@@ -5,6 +5,8 @@ date: 2021-01-04 21:50:00
 tags:
   - Home Buyer Tips
 excerpt: These are a few extra costs homebuyers might not be aware of.
+publish_as_a_podcast: true
+episode_description: These are a few extra costs homebuyers might not be aware of.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Q_+What+Costs+Do+Buyers+Need+to+Be+Aware+of_.mp4
 pullquote:

@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Home Seller Tips
 excerpt: 'If you want to know what a home’s value is, avoid instant valuation sites.'
+publish_as_a_podcast: true
+episode_description: 'If you want to know what a home’s value is, avoid instant valuation sites.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Q-+Should+You+Trust+Zillow+or+Realtor.com_.mp4
 pullquote: Most third-party sites don’t have access to the MLS.

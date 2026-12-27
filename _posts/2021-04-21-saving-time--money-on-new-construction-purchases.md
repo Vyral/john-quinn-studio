@@ -5,6 +5,8 @@ date: 2021-04-21 19:43:00
 tags:
   - Home Buyer Tips
 excerpt: Here’s how to save time and money when you buy new construction.
+publish_as_a_podcast: true
+episode_description: Here’s how to save time and money when you buy new construction.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Saving+Time+%26+Money+on+New+Construction+Purchases.mp4
 pullquote:

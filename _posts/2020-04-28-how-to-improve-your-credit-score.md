@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   There are a lot of things you can do to boost your credit score when buying a
   home. Here are my top three tips.
+publish_as_a_podcast: true
+episode_description: >-
+  There are a lot of things you can do to boost your credit score when buying a
+  home. Here are my top three tips.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/How+to+Improve+Your+Credit+Score.mp4
 pullquote: 'Once your score goes up, your interest rate will go down.'

@@ -5,6 +5,8 @@ date: 2021-09-20 00:00:00
 tags:
   - Home Seller Tips
 excerpt: Here’s my advice about doing plumbing and electrical work in your home.
+publish_as_a_podcast: true
+episode_description: Here’s my advice about doing plumbing and electrical work in your home.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Should+You+Do+Your+Own+Plumbing+and+Electrical+Work_.mp4
 pullquote:

@@ -5,6 +5,8 @@ date: 2020-12-07 20:23:31
 tags:
   - Home Seller Tips
 excerpt: Here are a couple things you need to know to pass a home inspection.
+publish_as_a_podcast: true
+episode_description: Here are a couple things you need to know to pass a home inspection.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Q_+How+Do+You+Pass+a+Home+Inspection_.mp4
 pullquote:

@@ -5,6 +5,8 @@ date: 2020-07-24 17:50:41
 tags:
   - Home Seller Tips
 excerpt: A pre-listing home inspection can help home sellers in many ways. Here’s how.
+publish_as_a_podcast: true
+episode_description: A pre-listing home inspection can help home sellers in many ways. Here’s how.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Pre-Listing+Home+Inspections.mp4
 pullquote: >-

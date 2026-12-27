@@ -9,6 +9,11 @@ excerpt: >-
   If you’re getting ready to sell your home and you’ve been thinking about
   making some upgrades to boost your value, proceed with caution. Here’s why a
   lot of big-ticket repairs won’t bring you a good return on your investment.
+publish_as_a_podcast: true
+episode_description: >-
+  If you’re getting ready to sell your home and you’ve been thinking about
+  making some upgrades to boost your value, proceed with caution. Here’s why a
+  lot of big-ticket repairs won’t bring you a good return on your investment.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Things+That+Wont+Bring+Significant+Value+to+Your+Property.mp4
 pullquote:

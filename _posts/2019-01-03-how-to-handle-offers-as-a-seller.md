@@ -5,6 +5,8 @@ date: 2019-01-03 18:03:12
 tags:
   - Home Seller Tips
 excerpt: Why is working with an agent as a seller so important? Let’s discuss.
+publish_as_a_podcast: true
+episode_description: Why is working with an agent as a seller so important? Let’s discuss.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+How+to+Handle+Offers+as+a+Seller.mp4
 pullquote: >-

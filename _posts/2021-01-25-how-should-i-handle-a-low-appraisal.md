@@ -5,6 +5,8 @@ date: 2021-01-25 18:27:10
 tags:
   - Home Seller Tips
 excerpt: Here are a few different ways you can sell your home after a low appraisal.
+publish_as_a_podcast: true
+episode_description: Here are a few different ways you can sell your home after a low appraisal.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/How+Should+I+Handle+a+Low+Appraisal_.mp4
 pullquote: Just because you have a low appraisal doesn’t mean you have a dead deal.

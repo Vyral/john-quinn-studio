@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   When it’s time to depersonalize your home for the market, devote your
   attention to these four categories.
+publish_as_a_podcast: true
+episode_description: >-
+  When it’s time to depersonalize your home for the market, devote your
+  attention to these four categories.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/The+4+Categories+of+Home+Depersonalization.mp4
 pullquote: We want to appeal to the largest number of buyers as possible.

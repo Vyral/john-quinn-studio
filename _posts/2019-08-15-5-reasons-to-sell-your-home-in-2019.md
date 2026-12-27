@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Selling your home is one of the best decisions you could make this year. Here
   are five reasons why.
+publish_as_a_podcast: true
+episode_description: >-
+  Selling your home is one of the best decisions you could make this year. Here
+  are five reasons why.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Memphis+Real+Estate-+5+Reasons+to+Sell+Your+Home+in+2019.mp4
 pullquote: >-

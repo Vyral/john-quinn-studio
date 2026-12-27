@@ -5,6 +5,8 @@ date: 2020-10-08 20:30:00
 tags:
   - Home Seller Tips
 excerpt: Here are the three questions you should ask every agent before hiring them.
+publish_as_a_podcast: true
+episode_description: Here are the three questions you should ask every agent before hiring them.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Q%3A+What+Questions+Should+I+Ask+My+Agent%3F.mp4
 pullquote:

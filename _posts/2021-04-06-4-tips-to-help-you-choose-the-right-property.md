@@ -5,6 +5,8 @@ date: 2021-04-06 21:51:00
 tags:
   - Home Buyer Tips
 excerpt: These four tips will help you choose the right home.
+publish_as_a_podcast: true
+episode_description: These four tips will help you choose the right home.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/4+Tips+to+Help+You+Choose+the+Right+Property.mp4
 pullquote: >-

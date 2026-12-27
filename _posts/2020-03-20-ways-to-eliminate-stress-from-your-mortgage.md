@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Here are three simple but powerful ways to make sure your mortgage doesn’t get
   the best of you.
+publish_as_a_podcast: true
+episode_description: >-
+  Here are three simple but powerful ways to make sure your mortgage doesn’t get
+  the best of you.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Ways+to+Eliminate+Stress+From+Your+Mortgage.mp4
 pullquote: >-

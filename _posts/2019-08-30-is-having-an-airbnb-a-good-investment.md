@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   You may like the idea of converting your home into an Airbnb, but before you
   jump at the opportunity, there are a few things to consider.
+publish_as_a_podcast: true
+episode_description: >-
+  You may like the idea of converting your home into an Airbnb, but before you
+  jump at the opportunity, there are a few things to consider.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Is+Having+an+Airbnb+a+Good+Investment_.mp4
 pullquote: >-

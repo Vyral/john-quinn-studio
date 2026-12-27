@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Home Seller Tips
 excerpt: Avoid getting stuck with a bad agent by asking these important questions.
+publish_as_a_podcast: true
+episode_description: Avoid getting stuck with a bad agent by asking these important questions.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+5+Questions+You+Should+Ask+Your+Real+Estate+Agent.mp4
 pullquote: >-

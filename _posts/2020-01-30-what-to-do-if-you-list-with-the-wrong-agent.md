@@ -5,6 +5,8 @@ date: 2020-01-30 23:33:00
 tags:
   - Home Seller Tips
 excerpt: So you listed your home with the wrong agent—what do you do now?
+publish_as_a_podcast: true
+episode_description: So you listed your home with the wrong agent—what do you do now?
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/What+to+Do+If+You+List+With+the+Wrong+Agent.mp4
 pullquote: >-

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Boosting your home’s value before selling doesn’t always have to include
   expensive remodels. Here are five alternative suggestions.
+publish_as_a_podcast: true
+episode_description: >-
+  Boosting your home’s value before selling doesn’t always have to include
+  expensive remodels. Here are five alternative suggestions.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Memphis+Real+Estate-+Maximize+home+value+Sept+1.mp4
 pullquote: Painting your door will do wonders for your curb appeal.

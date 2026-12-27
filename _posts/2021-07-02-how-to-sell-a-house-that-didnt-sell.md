@@ -5,6 +5,8 @@ date: 2021-07-02 15:03:25
 tags:
   - Home Seller Tips
 excerpt: If your home fails to sell on the market, here’s what you need to know.
+publish_as_a_podcast: true
+episode_description: If your home fails to sell on the market, here’s what you need to know.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/How+to+Sell+a+House+That+Didn%E2%80%99t+Sell.mp4
 pullquote:

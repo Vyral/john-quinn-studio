@@ -6,6 +6,8 @@ tags:
   - Home Seller Tips
   - Home Buyer Tips
 excerpt: What are the signs that it might be time to downsize?
+publish_as_a_podcast: true
+episode_description: What are the signs that it might be time to downsize?
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/3+Signs+It%E2%80%99s+Time+to+Downsize.mp4
 pullquote: You could buy a rental property with that passive income.

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Home inspections are an invaluable service that homebuyers need to take
   advantage of before going under contract.
+publish_as_a_podcast: true
+episode_description: >-
+  Home inspections are an invaluable service that homebuyers need to take
+  advantage of before going under contract.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+Are+Home+Inspections+Necessary+for+Homebuyers%253F.mp4
 pullquote: >-

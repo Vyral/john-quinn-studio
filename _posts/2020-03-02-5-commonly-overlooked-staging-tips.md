@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Staging your home can do wonders for its value—here are a few commonly
   overlooked staging tips to keep in mind.
+publish_as_a_podcast: true
+episode_description: >-
+  Staging your home can do wonders for its value—here are a few commonly
+  overlooked staging tips to keep in mind.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/5+Commonly+Overlooked+Staging+Tips.mp4
 pullquote:

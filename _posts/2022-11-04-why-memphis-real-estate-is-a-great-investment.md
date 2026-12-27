@@ -6,6 +6,10 @@ tags:
 excerpt: >-
   Investing in Memphis rental properties may be your ticket to financial
   freedom.
+publish_as_a_podcast: true
+episode_description: >-
+  Investing in Memphis rental properties may be your ticket to financial
+  freedom.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Why+Memphis+Real+Estate+Is+a+Great+Investment.mp4
 pullquote: Investing in rental property is not a get-rich-quick scheme.

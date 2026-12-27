@@ -5,6 +5,8 @@ date: 2018-09-26 17:02:07
 tags:
   - Home Seller Tips
 excerpt: Here are some things to consider before putting your home on the market.
+publish_as_a_podcast: true
+episode_description: Here are some things to consider before putting your home on the market.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+Putting+Your+Home+on+the+Market.mp4
 pullquote: >-

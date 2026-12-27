@@ -5,6 +5,8 @@ date: 2020-09-18 18:12:00
 tags:
   - Market Update
 excerpt: Here’s why buyers should seriously consider making a move right now.
+publish_as_a_podcast: true
+episode_description: Here’s why buyers should seriously consider making a move right now.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Q-+Whats+the+Latest+From+Our+Memphis+Market_.mp4
 pullquote:

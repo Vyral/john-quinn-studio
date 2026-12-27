@@ -5,6 +5,8 @@ date: 2021-02-22 20:06:00
 tags:
   - Home Seller Tips
 excerpt: Here’s how we handle multiple offers with our home-selling clients.
+publish_as_a_podcast: true
+episode_description: Here’s how we handle multiple offers with our home-selling clients.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/How+Should+Sellers+Handle+Multiple+Offers.mp4
 pullquote: We take pride in our ability to get our clients the best deal possible.

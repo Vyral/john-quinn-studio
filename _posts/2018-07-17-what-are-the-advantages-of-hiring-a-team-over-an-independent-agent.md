@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Today I want to look at the benefits of hiring a team like mine over an
   individual agent.
+publish_as_a_podcast: true
+episode_description: >-
+  Today I want to look at the benefits of hiring a team like mine over an
+  individual agent.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+What+Are+the+Advantages+of+Hiring+a+Team+Over+an+Independent+Agent%253F.mp4
 pullquote: >-

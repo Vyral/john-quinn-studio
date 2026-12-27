@@ -5,6 +5,8 @@ date: 2023-05-08 05:00:00
 tags:
   - Home Seller Tips
 excerpt: Here are a couple huge home renovation mistakes to avoid.
+publish_as_a_podcast: true
+episode_description: Here are a couple huge home renovation mistakes to avoid.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Which+Home+Renovation+Mistakes+Must+You+Avoid_.mp4
 pullquote: >-

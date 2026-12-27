@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   More and more homeowners are considering selling to investors instead of going
   the traditional route. Here are the advantages and disadvantages of doing so.
+publish_as_a_podcast: true
+episode_description: >-
+  More and more homeowners are considering selling to investors instead of going
+  the traditional route. Here are the advantages and disadvantages of doing so.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+Should+I+Sell+My+Home+to+an+Investor_.mp4
 pullquote: Investors are looking for good deals.

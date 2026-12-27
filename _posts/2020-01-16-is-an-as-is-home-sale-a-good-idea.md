@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   An “as is” home sale won’t fetch you top dollar, but there are ways to ensure
   your home receives necessary repairs. Here’s how.
+publish_as_a_podcast: true
+episode_description: >-
+  An “as is” home sale won’t fetch you top dollar, but there are ways to ensure
+  your home receives necessary repairs. Here’s how.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Is+an+As+Is+Home+Sale+a+Good+Idea_.mp4
 pullquote: >-

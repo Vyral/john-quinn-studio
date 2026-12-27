@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   What should you do with your pets when you put your house on the market? Today
   I’ll give you some advice.
+publish_as_a_podcast: true
+episode_description: >-
+  What should you do with your pets when you put your house on the market? Today
+  I’ll give you some advice.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Memphis+Real+Estate-+Advice+for+Home+Sellers+With+Pets.mp4
 pullquote: >-

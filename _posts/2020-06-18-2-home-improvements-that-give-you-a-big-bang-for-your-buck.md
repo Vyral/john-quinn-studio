@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   A nice paint job and brand-new carpet will give you the edge over the
   competition when you decide to sell.
+publish_as_a_podcast: true
+episode_description: >-
+  A nice paint job and brand-new carpet will give you the edge over the
+  competition when you decide to sell.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/2+Home+Improvements+That+Give+You+a+Big+Bang+for+Your+Buck.mp4
 pullquote: >-

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   How can you get the right price on your home without just giving it away?
   Today I’ll give you some key advice.
+publish_as_a_podcast: true
+episode_description: >-
+  How can you get the right price on your home without just giving it away?
+  Today I’ll give you some key advice.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+5+Questions+You+Should+Ask+Your+Real+Estate+Agent.mp4
 pullquote: >-

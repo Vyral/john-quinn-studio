@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Home Seller Tips
 excerpt: 'If you need to buy and sell a home at the same time, here are your options.'
+publish_as_a_podcast: true
+episode_description: 'If you need to buy and sell a home at the same time, here are your options.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/How+Do+You+Buy+and+Sell+at+the+Same+Time_.mp4
 pullquote: >-

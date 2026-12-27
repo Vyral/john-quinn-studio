@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   You’re better off calling an agent than using Zillow if you want to know your
   home’s value. Here’s why.
+publish_as_a_podcast: true
+episode_description: >-
+  You’re better off calling an agent than using Zillow if you want to know your
+  home’s value. Here’s why.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Why+You+Cant+Trust+Zillow.mp4
 pullquote: >-

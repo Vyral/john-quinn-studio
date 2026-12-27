@@ -5,6 +5,8 @@ date: 2019-06-04 16:22:00
 tags:
   - Home Seller Tips
 excerpt: Can we guarantee that your home will sell? The answer? Absolutely!
+publish_as_a_podcast: true
+episode_description: Can we guarantee that your home will sell? The answer? Absolutely!
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Memphis+Real+Estate-+We+Guarantee+We+Can+Sell+Your+House.mp4
 pullquote: >-

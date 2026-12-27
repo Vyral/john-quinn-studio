@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Here’s a good way to tell whether a real estate team will be able to give you
   the service you deserve.
+publish_as_a_podcast: true
+episode_description: >-
+  Here’s a good way to tell whether a real estate team will be able to give you
+  the service you deserve.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/November/What+Separates+Good+Real+Estate+Teams+From+Bad+Ones.mp4
 pullquote: >-

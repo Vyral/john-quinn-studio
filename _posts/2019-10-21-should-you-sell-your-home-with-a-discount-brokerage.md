@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   If you want to get top dollar on your home sale, choosing a discount brokerage
   might be a bad idea. Here’s why.
+publish_as_a_podcast: true
+episode_description: >-
+  If you want to get top dollar on your home sale, choosing a discount brokerage
+  might be a bad idea. Here’s why.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Should+You+Sell+Your+Home+With+a+Discount+Brokerage_.mp4
 pullquote: >-

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Buying a home is much easier if you have an experienced buyer’s agent by your
   side. Here’s why.
+publish_as_a_podcast: true
+episode_description: >-
+  Buying a home is much easier if you have an experienced buyer’s agent by your
+  side. Here’s why.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+How+to+Choose+the+Right+Agent.mp4
 pullquote: Having the right buyer’s agent will go a long way.

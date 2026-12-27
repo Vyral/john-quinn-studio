@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Will the home inspector soon be knocking on your door? If so, it’s time to
   prepare—here’s how.
+publish_as_a_podcast: true
+episode_description: >-
+  Will the home inspector soon be knocking on your door? If so, it’s time to
+  prepare—here’s how.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+How+to+Prepare+for+a+Home+Inspection.mp4
 pullquote: >-

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Wire fraud has become a devastating issue in real estate. Here’s what you need
   to know.
+publish_as_a_podcast: true
+episode_description: >-
+  Wire fraud has become a devastating issue in real estate. Here’s what you need
+  to know.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/The+Growing+Problem+of+Wire+Fraud.mp4
 pullquote: >-

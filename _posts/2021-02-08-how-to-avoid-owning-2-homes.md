@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Today we'll explain how to avoid being temporarily homeless when selling your
   home.
+publish_as_a_podcast: true
+episode_description: >-
+  Today we'll explain how to avoid being temporarily homeless when selling your
+  home.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/How+to+Avoid+Owning+2+Homes.mp4
 pullquote:

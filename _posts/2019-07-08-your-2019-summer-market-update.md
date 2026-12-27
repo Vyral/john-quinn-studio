@@ -5,6 +5,8 @@ date: 2019-07-08 19:41:00
 tags:
   - Market Update
 excerpt: Today I’ll answer some of your burning questions in my summer market update.
+publish_as_a_podcast: true
+episode_description: Today I’ll answer some of your burning questions in my summer market update.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Memphis+Real+Estate-+Your+2019+Summer+Market+Update.mp4
 pullquote: >-

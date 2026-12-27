@@ -5,6 +5,8 @@ date: 2019-02-19 21:21:04
 tags:
   - Home Seller Tips
 excerpt: Don’t pull the plug just yet—here’s how to handle utilities after a sale.
+publish_as_a_podcast: true
+episode_description: Don’t pull the plug just yet—here’s how to handle utilities after a sale.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+How+to+Handle+Utilities+in+a+Home+Sale.mp4
 pullquote: Have all the arrangements taken care of before moving into your new home.

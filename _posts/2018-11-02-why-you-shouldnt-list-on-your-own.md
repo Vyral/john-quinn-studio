@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   If you think you can list by yourself and achieve the same results as you
   would with the help of an agent, you may want to reconsider.
+publish_as_a_podcast: true
+episode_description: >-
+  If you think you can list by yourself and achieve the same results as you
+  would with the help of an agent, you may want to reconsider.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+Why+You+Shouldnt+List+on+Your+Own.mp4
 pullquote: >-

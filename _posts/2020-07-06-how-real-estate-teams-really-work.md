@@ -8,6 +8,10 @@ tags:
 excerpt: >-
   Not all real estate teams are created equal. Here’s how you can spot a good
   team from a bad one.
+publish_as_a_podcast: true
+episode_description: >-
+  Not all real estate teams are created equal. Here’s how you can spot a good
+  team from a bad one.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/How+Real+Estate+Teams+Really+Work.mp4
 pullquote: Find a team where the leader is an experienced agent.

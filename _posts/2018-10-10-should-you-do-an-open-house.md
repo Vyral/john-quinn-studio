@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Should you have an open house? Today I will go over some of the pros and cons
   of having one to help you decide.
+publish_as_a_podcast: true
+episode_description: >-
+  Should you have an open house? Today I will go over some of the pros and cons
+  of having one to help you decide.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/John+Quinn/Videos/Memphis+Real+Estate-+Should+You+Do+an+Open+House%253F.mp4
 pullquote: 'Ultimately, having an open house is going to be your personal decision.'

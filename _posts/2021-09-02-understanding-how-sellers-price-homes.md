@@ -5,6 +5,8 @@ date: 2021-09-02 21:20:43
 tags:
   - Home Buyer Tips
 excerpt: Buyers have two primary considerations when looking for a house.
+publish_as_a_podcast: true
+episode_description: Buyers have two primary considerations when looking for a house.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Understanding+How+Sellers+Price+Homes.mp4
 pullquote:

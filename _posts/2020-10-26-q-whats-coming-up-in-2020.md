@@ -5,6 +5,8 @@ date: 2020-10-26 18:54:00
 tags:
   - Market Update
 excerpt: Here are my Memphis real estate market predictions for the rest of 2020.
+publish_as_a_podcast: true
+episode_description: Here are my Memphis real estate market predictions for the rest of 2020.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Q-+Whats+Coming+Up+in+2020_.mp4
 pullquote: I believe our Memphis market will remain strong.

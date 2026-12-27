@@ -5,6 +5,8 @@ date: 2020-08-27 18:26:00
 tags:
   - Home Seller Tips
 excerpt: What rooms do homebuyers care about the most?
+publish_as_a_podcast: true
+episode_description: What rooms do homebuyers care about the most?
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Q-+Which+Rooms+Do+Homebuyers+Care+About+Most_.mp4
 pullquote: 'Key tip for home sellers: Get rid of any carpet in the master bathroom!'

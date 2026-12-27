@@ -5,6 +5,8 @@ date: 2021-05-26 20:04:00
 tags:
   - Home Buyer Tips
 excerpt: Here’s a look at the role your credit score plays in getting a mortgage.
+publish_as_a_podcast: true
+episode_description: Here’s a look at the role your credit score plays in getting a mortgage.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/What+Credit+Score+Do+Homebuyers+Need_.mp4
 pullquote:

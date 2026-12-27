@@ -5,6 +5,8 @@ date: 2021-03-23 16:25:00
 tags:
   - Home Seller Tips
 excerpt: Today we'll look at some key real estate issues involving divorce.
+publish_as_a_podcast: true
+episode_description: Today we'll look at some key real estate issues involving divorce.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Key+Questions+to+Ask+About+a+Home+During+a+Divorce.mp4
 pullquote:

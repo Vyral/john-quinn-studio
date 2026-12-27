@@ -5,6 +5,8 @@ date: 2020-11-18 15:57:00
 tags:
   - Home Seller Tips
 excerpt: Here’s what you need to know before accepting a contingent offer.
+publish_as_a_podcast: true
+episode_description: Here’s what you need to know before accepting a contingent offer.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/John+Quinn/Videos/Q_+Should+You+Accept+a+Contingent+Offer_.mp4
 pullquote: These are important factors in determining whether to accept the offer or not.
