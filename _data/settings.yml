@@ -52,6 +52,9 @@ client:
   longitude: null
   phone_display: '901-581-8100'
   phone_e164: '+19015818100'
+  phone_2: '901-685-6000'
+  phone_area: Direct
+  phone_area_2: Main
   socials:
     facebook: 'https://www.facebook.com/JohnQuinnTeam'
     instagram: 'https://www.instagram.com/john.quinn.team/'
